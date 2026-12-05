@@ -49,7 +49,7 @@
       position: absolute;
       z-index: -2;
       inset: -16px;
-      background-image: url("Background_1.jpg");
+      background-image: url("Background_1.webp");
       background-position: center center;
       background-size: auto 97%;
       background-repeat: no-repeat;
@@ -579,6 +579,7 @@
       display: block;
       width: 100%;
       height: auto;
+      aspect-ratio: 2 / 3;
       border-radius: 16px;
       object-fit: cover;
     }
@@ -705,7 +706,7 @@
       display: grid;
       align-items: end;
       overflow: hidden;
-      background: #3b0809 url("NAM01745.jpg") center 42% / cover no-repeat;
+      background: #3b0809 url("NAM01745.webp") center 42% / cover no-repeat;
       color: #fff;
     }
     .thank-you-section::before {
@@ -830,14 +831,14 @@ x    }
       <div class="couple">
         <div class="person">
           <div class="portrait">
-            <img class="groom-image" src="../NAM00255.jpg" alt="Vũ Nhật Nam">
+            <img class="groom-image" src="NAM00255.webp" alt="Vũ Nhật Nam" loading="lazy" decoding="async">
           </div>
           <p class="person-label">CHÚ RỂ</p>
           <p class="person-name">Vũ Nhật Nam</p>
         </div>
         <div class="person">
           <div class="portrait">
-            <img class="bride-image" src="bride.jpg" alt="Nguyễn Thị Hoan">
+            <img class="bride-image" src="bride.webp" alt="Nguyễn Thị Hoan" loading="lazy" decoding="async">
           </div>
           <p class="person-label">CÔ DÂU</p>
           <p class="person-name">Nguyễn Thị Hoan</p>
@@ -959,7 +960,7 @@ x    }
       </header>
       <div class="party-list">
         <article class="party-card">
-          <img class="party-photo" src="Background_1.jpg" alt="Cô dâu chú rể trong tiệc cưới nhà trai">
+          <img class="party-photo" src="Background_1.webp" alt="Cô dâu chú rể trong tiệc cưới nhà trai" loading="lazy" decoding="async">
           <div>
             <p class="party-side">NHÀ TRAI</p>
             <h3 class="party-name">Tiệc cưới nhà trai</h3>
@@ -972,7 +973,7 @@ x    }
           </div>
         </article>
         <article class="party-card">
-          <img class="party-photo" src="NAM00208.jpg" alt="Cô dâu chú rể trong tiệc cưới nhà gái">
+          <img class="party-photo" src="NAM00208.webp" alt="Cô dâu chú rể trong tiệc cưới nhà gái" loading="lazy" decoding="async">
           <div>
             <p class="party-side">NHÀ GÁI</p>
             <h3 class="party-name">Tiệc cưới nhà gái</h3>
@@ -995,16 +996,16 @@ x    }
       </header>
       <div class="gallery-grid">
         <div class="gallery-column">
-          <img class="gallery-photo" src="NAM00630.jpg" alt="Cô dâu chú rể đứng giữa hoa">
-          <img class="gallery-photo" src="Background_1.jpg" alt="Cô dâu chú rể trao nhau khoảnh khắc ngọt ngào">
-          <img class="gallery-photo" src="NAM00488.jpg" alt="Cô dâu chú rể ngồi bên nhau">
-          <img class="gallery-photo" src="NAM00343.jpg" alt="Cô dâu chú rể trong lễ phục cưới">
+          <img class="gallery-photo" src="NAM00630.webp" alt="Cô dâu chú rể đứng giữa hoa" loading="lazy" decoding="async">
+          <img class="gallery-photo" src="Background_1.webp" alt="Cô dâu chú rể trao nhau khoảnh khắc ngọt ngào" loading="lazy" decoding="async">
+          <img class="gallery-photo" src="NAM00488.webp" alt="Cô dâu chú rể ngồi bên nhau" loading="lazy" decoding="async">
+          <img class="gallery-photo" src="NAM00343.webp" alt="Cô dâu chú rể trong lễ phục cưới" loading="lazy" decoding="async">
         </div>
         <div class="gallery-column">
-          <img class="gallery-photo gallery-photo--landscape" src="NAM01105.jpg" alt="Cô dâu chú rể ngồi trong khu vườn">
-          <img class="gallery-photo" src="NAM00255.jpg" alt="Cô dâu chú rể đứng bên nhau">
-          <img class="gallery-photo" src="NAM00285.jpg" alt="Cô dâu chú rể nhìn nhau">
-          <img class="gallery-photo" src="NAM01745.jpg" alt="Cô dâu chú rể trong trang phục truyền thống">
+          <img class="gallery-photo gallery-photo--landscape" src="NAM01105.webp" alt="Cô dâu chú rể ngồi trong khu vườn" loading="lazy" decoding="async">
+          <img class="gallery-photo" src="NAM00255.webp" alt="Cô dâu chú rể đứng bên nhau" loading="lazy" decoding="async">
+          <img class="gallery-photo" src="NAM00285.webp" alt="Cô dâu chú rể nhìn nhau" loading="lazy" decoding="async">
+          <img class="gallery-photo" src="NAM01745.webp" alt="Cô dâu chú rể trong trang phục truyền thống" loading="lazy" decoding="async">
         </div>
       </div>
     </section>
@@ -1020,7 +1021,7 @@ x    }
           <h3 class="gift-recipient">Vũ Nhật Nam</h3>
           <button class="gift-toggle" type="button" aria-expanded="false" aria-controls="groomGiftDetails">Xem mã QR</button>
           <div class="gift-details" id="groomGiftDetails" hidden>
-            <img class="gift-qr" src="https://img.vietqr.io/image/VIB-369846374-compact2.png?accountName=VU%20NHAT%20NAM" alt="Mã QR nhận quà cho Vũ Nhật Nam">
+            <img class="gift-qr" src="https://img.vietqr.io/image/VIB-369846374-compact2.png?accountName=VU%20NHAT%20NAM" alt="Mã QR nhận quà cho Vũ Nhật Nam" loading="lazy" decoding="async">
             <p class="gift-bank">VIB</p>
             <p class="gift-account-number">3698 4637 4</p>
             <p class="gift-account-name">VU NHAT NAM</p>
@@ -1033,7 +1034,7 @@ x    }
           <h3 class="gift-recipient">Nguyễn Thị Hoan</h3>
           <button class="gift-toggle" type="button" aria-expanded="false" aria-controls="brideGiftDetails">Xem mã QR</button>
           <div class="gift-details" id="brideGiftDetails" hidden>
-            <img class="gift-qr" src="https://img.vietqr.io/image/ICB-101872273088-compact2.png?accountName=NGUYEN%20THI%20HOAN" alt="Mã QR nhận quà cho Nguyễn Thị Hoan">
+            <img class="gift-qr" src="https://img.vietqr.io/image/ICB-101872273088-compact2.png?accountName=NGUYEN%20THI%20HOAN" alt="Mã QR nhận quà cho Nguyễn Thị Hoan" loading="lazy" decoding="async">
             <p class="gift-bank">VietinBank</p>
             <p class="gift-account-number">1018 7227 3088</p>
             <p class="gift-account-name">NGUYEN THI HOAN</p>
