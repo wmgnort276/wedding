@@ -1,0 +1,1182 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#eee9e3">
+  <title>Vũ Nhật Nam & Nguyễn Thị Hoan — Wedding</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ink: #382b27;
+      --muted-ink: rgba(56, 43, 39, .78);
+      --cream: #fbf8f4;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; min-height: 100%; }
+    body {
+      min-height: 100svh;
+      display: grid;
+      place-items: center;
+      background: #e9e3dc;
+      color: var(--ink);
+      font-family: Montserrat, sans-serif;
+    }
+    .invitation {
+      position: relative;
+      isolation: isolate;
+      width: min(100%, 480px);
+      min-height: 100svh;
+      overflow: hidden;
+      display: block;
+      text-align: center;
+      background: #e8e1da;
+    }
+    .content {
+      position: relative;
+      isolation: isolate;
+      width: 100%;
+      min-height: 100svh;
+      padding: clamp(132px, 20vh, 176px) 22px 70px;
+      display: flex;
+      align-items: center;
+      flex-direction: column;
+    }
+    .content::before {
+      content: "";
+      position: absolute;
+      z-index: -2;
+      inset: -16px;
+      background-image: url("Background_1.jpg");
+      background-position: center center;
+      background-size: auto 97%;
+      background-repeat: no-repeat;
+      filter: blur(1px);
+    }
+    .content::after {
+      content: "";
+      position: absolute;
+      z-index: -1;
+      inset: 0;
+      background:
+        linear-gradient(180deg, rgba(249,246,241,.48), rgba(249,246,241,.42) 48%, rgba(249,246,241,.68)),
+        rgba(250,247,242,.18);
+    }
+    .eyebrow {
+      margin: 0 0 25px;
+      color: var(--muted-ink);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: .31em;
+      line-height: 1.8;
+      white-space: nowrap;
+    }
+    .names {
+      margin: 0;
+      width: 100%;
+      font-family: "Great Vibes", cursive;
+      font-weight: 400;
+      font-size: clamp(55px, 15vw, 76px);
+      line-height: .96;
+      letter-spacing: -.035em;
+      color: var(--ink);
+      text-shadow: 0 1px 10px rgba(255,255,255,.22);
+    }
+    .name-line { display: block; }
+    .ampersand {
+      display: block;
+      margin: 8px 0 5px;
+      font-family: "Great Vibes", cursive;
+      font-size: .62em;
+      color: #b49a83;
+      line-height: 1;
+    }
+    .date {
+      margin-top: 28px;
+      padding: 9px 23px 8px;
+      border-radius: 999px;
+      background: rgba(250,246,240,.72);
+      color: #594840;
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: .34em;
+      white-space: nowrap;
+    }
+    @media (min-width: 600px) {
+      .invitation { min-height: min(100svh, 900px); }
+      .content { padding-top: 165px; }
+    }
+    @media (max-height: 700px) {
+      .content { padding-top: 105px; }
+      .names { font-size: clamp(48px, 13vw, 66px); }
+      .date { margin-top: 20px; }
+    }
+    .story {
+      position: relative;
+      width: 100%;
+      min-height: 100svh;
+      padding: 74px 34px 32px;
+      background: var(--cream);
+    }
+    .story-flower {
+      width: 78px;
+      height: 24px;
+      margin: 0 auto 12px;
+      color: #9e8064;
+    }
+    .story-kicker {
+      margin: 0 0 24px;
+      color: #b4977d;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: .34em;
+      white-space: nowrap;
+    }
+    .story-copy {
+      max-width: 405px;
+      margin: 0 auto;
+      color: #2f3b43;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 18px;
+      line-height: 1.48;
+    }
+    .parents {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 36px;
+      margin: 43px 0 0;
+    }
+    .parent-side {
+      min-width: 0;
+    }
+    .parent-label {
+      margin: 0 0 12px;
+      color: #b4977d;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: .34em;
+    }
+    .parent-name {
+      margin: 0;
+      color: #2f3b43;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 16px;
+      line-height: 1.55;
+    }
+    .couple {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: end;
+      gap: 15px;
+      margin-top: 54px;
+    }
+    .person {
+      min-width: 0;
+    }
+    .portrait {
+      position: relative;
+      height: 310px;
+      overflow: hidden;
+      background: #dfe2df;
+    }
+    .person:first-child .portrait {
+      border-radius: 50% 50% 0 0 / 34% 34% 0 0;
+      border: 1px solid rgba(255,255,255,.85);
+    }
+    .person:last-child .portrait {
+      border-radius: 50% 50% 0 0 / 28% 28% 0 0;
+    }
+    .portrait img {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: cover;
+    }
+    .groom-image {
+      object-position: 50% 50%;
+    }
+    .bride-image {
+      object-position: 50% 28%;
+    }
+    .person-label {
+      margin: 22px 0 3px;
+      color: #b4977d;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: .34em;
+    }
+    .person-name {
+      min-height: 64px;
+      margin: 0;
+      color: #2f3b43;
+      font-family: "Great Vibes", cursive;
+      font-size: 31px;
+      line-height: 1.05;
+    }
+    .story-ampersand {
+      position: absolute;
+      left: 50%;
+      bottom: 89px;
+      z-index: 2;
+      width: 44px;
+      transform: translateX(-50%);
+      color: #dda3a0;
+      font-family: "Great Vibes", cursive;
+      font-size: 48px;
+      line-height: 1;
+    }
+    .calendar-section {
+      min-height: 100svh;
+      padding: 48px 32px;
+      display: grid;
+      place-items: center;
+      background: var(--cream);
+    }
+    .calendar-card {
+      width: 100%;
+      max-width: 420px;
+      padding: 34px 22px 30px;
+      border: 1px solid #e9ddd2;
+      border-radius: 30px;
+      background: rgba(255, 255, 255, .72);
+    }
+    .calendar-kicker {
+      margin: 0 0 5px;
+      color: #a58d7c;
+      font-size: 12px;
+      letter-spacing: .34em;
+    }
+    .calendar-month {
+      margin: 0 0 19px;
+      color: var(--ink);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 30px;
+      font-style: italic;
+      font-weight: 400;
+    }
+    .calendar-weekdays,
+    .calendar-days {
+      display: grid;
+      grid-template-columns: repeat(7, minmax(0, 1fr));
+      align-items: center;
+    }
+    .calendar-weekdays {
+      margin-bottom: 8px;
+      color: #9a8172;
+      font-size: 14px;
+    }
+    .calendar-days {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+    .calendar-weekdays span,
+    .calendar-days time {
+      display: grid;
+      min-width: 0;
+      height: 48px;
+      place-items: center;
+    }
+    .calendar-days time {
+      position: relative;
+      color: var(--ink);
+      font-size: 16px;
+      font-variant-numeric: tabular-nums;
+    }
+    .calendar-days time:nth-child(7n) {
+      color: #d98270;
+    }
+    .calendar-days .wedding-day {
+      color: #fff !important;
+      font-weight: 600;
+    }
+    .wedding-heart {
+      position: absolute;
+      z-index: 0;
+      top: 50%;
+      left: 50%;
+      width: 42px;
+      height: 42px;
+      transform: translate(-50%, -50%);
+      fill: #dcb6a8;
+    }
+    .wedding-day > span {
+      position: relative;
+      z-index: 1;
+    }
+    .wedding-day {
+      isolation: isolate;
+    }
+    .countdown {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 9px;
+      margin-top: 30px;
+    }
+    .countdown-item {
+      min-width: 0;
+      padding-top: 10px;
+      border-top: 1px solid #e9ddd2;
+    }
+    .countdown-value {
+      display: block;
+      color: var(--ink);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(29px, 8vw, 40px);
+      line-height: 1.15;
+      font-variant-numeric: tabular-nums;
+    }
+    .countdown-label {
+      display: block;
+      margin-top: 5px;
+      color: #a58d7c;
+      font-size: 12px;
+      letter-spacing: .08em;
+    }
+    .ceremony-section {
+      min-height: 100svh;
+      padding: 58px 32px 48px;
+      display: flex;
+      align-items: center;
+      flex-direction: column;
+      background: var(--cream);
+    }
+    .ceremony-heading {
+      margin: 0 0 32px;
+    }
+    .ceremony-kicker {
+      margin: 0 0 12px;
+      color: #a58d7c;
+      font-size: 12px;
+      letter-spacing: .34em;
+    }
+    .ceremony-title {
+      margin: 0;
+      color: var(--ink);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(26px, 7vw, 36px);
+      font-style: italic;
+      font-weight: 400;
+      line-height: 1.2;
+    }
+    .ceremony-card {
+      width: 100%;
+      max-width: 420px;
+      padding: 22px 20px;
+      border: 1px solid #e9ddd2;
+      border-radius: 30px;
+      background: rgba(255, 255, 255, .72);
+      text-align: left;
+    }
+    .ceremony-event {
+      display: grid;
+      grid-template-columns: 62px minmax(0, 1fr);
+      gap: 17px;
+      padding: 12px 0 24px;
+    }
+    .ceremony-event + .ceremony-event {
+      padding: 24px 0 12px;
+      border-top: 1px solid #e9ddd2;
+    }
+    .ceremony-date {
+      display: flex;
+      align-items: center;
+      flex-direction: column;
+      border-right: 1px solid #e9ddd2;
+      color: var(--ink);
+      font-family: Georgia, "Times New Roman", serif;
+    }
+    .ceremony-date-day {
+      font-size: 34px;
+      line-height: 1;
+    }
+    .ceremony-date-month {
+      margin-top: 8px;
+      color: #a58d7c;
+      font-family: Montserrat, sans-serif;
+      font-size: 11px;
+      white-space: nowrap;
+    }
+    .ceremony-side {
+      margin: 0 0 6px;
+      color: #b4977d;
+      font-size: 12px;
+      letter-spacing: .3em;
+    }
+    .ceremony-name {
+      margin: 0 0 8px;
+      color: var(--ink);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 26px;
+      font-style: italic;
+      line-height: 1.2;
+    }
+    .ceremony-time {
+      display: block;
+      color: #332b27;
+      font-size: 15px;
+      font-weight: 600;
+      line-height: 1.5;
+    }
+    .ceremony-lunar {
+      margin: 2px 0 12px;
+      color: #a58d7c;
+      font-size: 14px;
+      line-height: 1.5;
+    }
+    .ceremony-address {
+      margin: 0 0 8px;
+      color: #382f2a;
+      font-size: 16px;
+      line-height: 1.7;
+    }
+    .ceremony-directions {
+      color: #382f2a;
+      font-size: 14px;
+      letter-spacing: .08em;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+    .party-section {
+      min-height: 100svh;
+      padding: 58px 32px 48px;
+      background: var(--cream);
+    }
+    .party-heading {
+      max-width: 390px;
+      margin: 0 auto 34px;
+    }
+    .party-kicker {
+      margin: 0 0 14px;
+      color: #a58d7c;
+      font-size: 12px;
+      letter-spacing: .34em;
+    }
+    .party-title {
+      margin: 0 0 22px;
+      color: var(--ink);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(30px, 8vw, 40px);
+      font-style: italic;
+      font-weight: 400;
+      line-height: 1.2;
+    }
+    .party-intro {
+      margin: 0;
+      color: #382f2a;
+      font-size: 17px;
+      line-height: 1.8;
+    }
+    .party-list {
+      display: grid;
+      gap: 18px;
+      width: 100%;
+      max-width: 420px;
+      margin: 0 auto;
+    }
+    .party-card {
+      display: grid;
+      grid-template-columns: minmax(0, .68fr) minmax(0, 1.1fr);
+      gap: 18px;
+      padding: 20px;
+      border-radius: 26px;
+      background: #f5e5de;
+      text-align: left;
+    }
+    .party-photo {
+      width: 100%;
+      height: 180px;
+      border-radius: 17px;
+      object-fit: cover;
+    }
+    .party-side {
+      margin: 0 0 6px;
+      color: #b4977d;
+      font-size: 12px;
+      letter-spacing: .3em;
+    }
+    .party-name {
+      margin: 0 0 10px;
+      color: var(--ink);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 25px;
+      font-style: italic;
+      font-weight: 400;
+      line-height: 1.2;
+    }
+    .party-time {
+      display: block;
+      color: #332b27;
+      font-size: 15px;
+      font-weight: 600;
+      line-height: 1.5;
+    }
+    .party-lunar {
+      margin: 2px 0 10px;
+      color: #a58d7c;
+      font-size: 14px;
+      line-height: 1.5;
+    }
+    .party-address {
+      margin: 0;
+      color: #382f2a;
+      font-size: 15px;
+      line-height: 1.6;
+    }
+    .party-actions {
+      grid-column: 1 / -1;
+      display: flex;
+      gap: 10px;
+    }
+    .party-action {
+      flex: 1;
+      min-width: 0;
+      min-height: 54px;
+      display: grid;
+      place-items: center;
+      border: 1px solid #c9a18f;
+      border-radius: 999px;
+      color: #382f2a;
+      font-size: 15px;
+      text-decoration: none;
+    }
+    .gallery-section {
+      padding: 34px 10px 28px;
+      background: var(--cream);
+    }
+    .gallery-heading {
+      margin: 0 0 32px;
+    }
+    .gallery-kicker {
+      margin: 0 0 14px;
+      color: #a58d7c;
+      font-size: 12px;
+      letter-spacing: .34em;
+    }
+    .gallery-title {
+      margin: 0;
+      color: var(--ink);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 38px;
+      font-style: italic;
+      font-weight: 400;
+      line-height: 1.2;
+    }
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      align-items: start;
+      gap: 10px;
+    }
+    .gallery-column {
+      display: grid;
+      gap: 10px;
+      min-width: 0;
+    }
+    .gallery-photo {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 16px;
+      object-fit: cover;
+    }
+    .gallery-photo--landscape {
+      height: 154px;
+      object-position: center 25%;
+    }
+    .gift-section {
+      min-height: 100svh;
+      padding: 58px 32px 48px;
+      background: var(--cream);
+    }
+    .gift-heading {
+      margin: 0 0 38px;
+    }
+    .gift-kicker {
+      margin: 0 0 14px;
+      color: #a58d7c;
+      font-size: 12px;
+      letter-spacing: .34em;
+    }
+    .gift-title {
+      margin: 0;
+      color: var(--ink);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 38px;
+      font-style: italic;
+      font-weight: 400;
+      line-height: 1.2;
+    }
+    .gift-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+      width: 100%;
+      max-width: 420px;
+      margin: 0 auto;
+    }
+    .gift-card {
+      min-width: 0;
+      padding: 22px 14px;
+      border: 1px solid #e9ddd2;
+      border-radius: 26px;
+      background: rgba(255, 255, 255, .72);
+    }
+    .gift-recipient-label {
+      margin: 0 0 7px;
+      color: #a58d7c;
+      font-size: 12px;
+      letter-spacing: .16em;
+    }
+    .gift-recipient {
+      margin: 0 0 18px;
+      color: var(--ink);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 21px;
+      font-style: italic;
+      font-weight: 400;
+      line-height: 1.25;
+    }
+    .gift-toggle,
+    .gift-copy {
+      min-height: 42px;
+      padding: 9px 14px;
+      border: 0;
+      border-radius: 999px;
+      background: #b59b83;
+      color: #fff;
+      font: inherit;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .gift-toggle {
+      width: 100%;
+    }
+    .gift-details {
+      display: grid;
+      justify-items: center;
+      gap: 8px;
+      margin-top: 16px;
+    }
+    .gift-details[hidden] {
+      display: none;
+    }
+    .gift-qr {
+      display: block;
+      width: min(100%, 150px);
+      aspect-ratio: 1;
+      object-fit: contain;
+      background: #fff;
+    }
+    .gift-bank,
+    .gift-account-name {
+      margin: 0;
+      color: #a58d7c;
+      font-size: 14px;
+    }
+    .gift-account-number {
+      margin: 0;
+      color: var(--ink);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 18px;
+      letter-spacing: .04em;
+      line-height: 1.25;
+    }
+    .gift-copy {
+      min-height: 36px;
+      padding: 7px 12px;
+      border: 1px solid #c9a18f;
+      background: transparent;
+      color: #382f2a;
+    }
+    .gift-copy-status {
+      min-height: 1em;
+      color: #8a725f;
+      font-size: 11px;
+    }
+    .thank-you-section {
+      position: relative;
+      isolation: isolate;
+      min-height: 100svh;
+      padding: 28px 24px 50px;
+      display: grid;
+      align-items: end;
+      overflow: hidden;
+      background: #3b0809 url("NAM01745.jpg") center 42% / cover no-repeat;
+      color: #fff;
+    }
+    .thank-you-section::before {
+      content: "";
+      position: absolute;
+      z-index: 0;
+      inset: 0;
+      background: linear-gradient(180deg, transparent 48%, rgba(0, 0, 0, .34));
+    }
+    .thank-you-content {
+      position: relative;
+      z-index: 1;
+    }
+    .thank-you-title {
+      margin: 0 0 14px;
+      color: #fff;
+      font-family: "Great Vibes", cursive;
+      font-size: 64px;
+      font-weight: 400;
+      line-height: 1;
+      text-shadow: 0 2px 12px rgba(0, 0, 0, .28);
+    }
+    .thank-you-names {
+      margin: 0 0 26px;
+      color: #fff;
+      font-size: 12px;
+      letter-spacing: .24em;
+      line-height: 1.8;
+      text-shadow: 0 1px 8px rgba(0, 0, 0, .5);
+    }
+    .thank-you-actions {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+    }
+    .thank-you-action {
+      min-height: 42px;
+      padding: 9px 16px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid rgba(255, 255, 255, .9);
+      border-radius: 999px;
+      background: transparent;
+      color: #fff;
+      font: inherit;
+      font-size: 14px;
+      text-decoration: none;
+      cursor: pointer;
+    }
+    .thank-you-status {
+      min-height: 1em;
+      margin: 8px 0 0;
+      color: #fff;
+      font-size: 12px;
+    }
+    @media (max-width: 380px) {
+      .gift-section { padding-right: 20px; padding-left: 20px; }
+      .gift-grid { gap: 10px; }
+      .gift-card { padding-right: 10px; padding-left: 10px; }
+      .gift-recipient { font-size: 18px; }
+      .gift-toggle,
+      .gift-copy { font-size: 12px; }
+    }
+    #musicToggle {
+      position: fixed;
+      right: calc(50% - 224px);
+      bottom: 18px;
+      z-index: 20;
+      width: 42px;
+      height: 42px;
+      border: 1px solid rgba(255,255,255,.72);
+      border-radius: 50%;
+      background: rgba(72,58,50,.72);
+      color: #fff;
+      font-size: 18px;
+      cursor: pointer;
+      backdrop-filter: blur(4px);
+    }
+    @media (max-width: 480px) {
+      #musicToggle { right: 16px; }
+x    }
+  </style>
+</head>
+<body>
+  <main class="invitation" aria-label="Thiệp cưới">
+    <section class="content">
+      <p class="eyebrow">WE ARE GETTING MARRIED</p>
+      <h1 class="names">
+        <span class="name-line">Vũ Nhật</span>
+        <span class="name-line">Nam</span>
+        <span class="ampersand">&amp;</span>
+        <span class="name-line">Nguyễn</span>
+        <span class="name-line">Thị Hoan</span>
+      </h1>
+      <div class="date">27 · 12 · 2026</div>
+    </section>
+    
+    <section class="story" id="story" aria-label="Thông tin đôi uyên ương">
+      <svg class="story-flower" viewBox="0 0 78 24" fill="none" aria-hidden="true">
+        <path d="M39 15c-5-8-12-11-22-7 8 0 13 3 16 9M39 15c5-8 12-11 22-7-8 0-13 3-16 9M39 14c-1-5 1-9 7-12M39 14c1-5-1-9-7-12" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+        <path d="M12 21h54" stroke="currentColor" stroke-width=".8"/>
+      </svg>
+
+      <p class="story-kicker">TRÂN TRỌNG KÍNH MỜI</p>
+      <p class="story-copy">
+        Tới dự lễ thành hôn chung vui cùng gia đình chúng tôi.
+        Sự hiện diện của bạn là món quà ý nghĩa nhất trong ngày hạnh phúc của chúng tôi.
+      </p>
+
+      <div class="parents">
+        <div class="parent-side">
+          <p class="parent-label">NHÀ TRAI</p>
+          <p class="parent-name">Ông Vũ Nhật Giang<br>Bà Vũ Thị Ngát</p>
+        </div>
+        <div class="parent-side">
+          <p class="parent-label">NHÀ GÁI</p>
+          <p class="parent-name">Ông Nguyễn Văn Thế<br>Bà Nguyễn Thị Hoa</p>
+        </div>
+      </div>
+
+      <div class="couple">
+        <div class="person">
+          <div class="portrait">
+            <img class="groom-image" src="../NAM00255.jpg" alt="Vũ Nhật Nam">
+          </div>
+          <p class="person-label">CHÚ RỂ</p>
+          <p class="person-name">Vũ Nhật Nam</p>
+        </div>
+        <div class="person">
+          <div class="portrait">
+            <img class="bride-image" src="bride.jpg" alt="Nguyễn Thị Hoan">
+          </div>
+          <p class="person-label">CÔ DÂU</p>
+          <p class="person-name">Nguyễn Thị Hoan</p>
+        </div>
+      </div>
+      <span class="story-ampersand">&amp;</span>
+    </section>
+
+    <section class="calendar-section" aria-label="Lịch cưới">
+      <div class="calendar-card">
+        <p class="calendar-kicker">SAVE THE DATE</p>
+        <h2 class="calendar-month">Tháng 12 · 2026</h2>
+        <div class="calendar-weekdays" aria-hidden="true">
+          <span>T2</span><span>T3</span><span>T4</span><span>T5</span>
+          <span>T6</span><span>T7</span><span>CN</span>
+        </div>
+        <div class="calendar-days" aria-label="Lịch tháng 12 năm 2026">
+          <span aria-hidden="true"></span>
+          <time datetime="2026-12-01">1</time>
+          <time datetime="2026-12-02">2</time>
+          <time datetime="2026-12-03">3</time>
+          <time datetime="2026-12-04">4</time>
+          <time datetime="2026-12-05">5</time>
+          <time datetime="2026-12-06">6</time>
+          <time datetime="2026-12-07">7</time>
+          <time datetime="2026-12-08">8</time>
+          <time datetime="2026-12-09">9</time>
+          <time datetime="2026-12-10">10</time>
+          <time datetime="2026-12-11">11</time>
+          <time datetime="2026-12-12">12</time>
+          <time datetime="2026-12-13">13</time>
+          <time datetime="2026-12-14">14</time>
+          <time datetime="2026-12-15">15</time>
+          <time datetime="2026-12-16">16</time>
+          <time datetime="2026-12-17">17</time>
+          <time datetime="2026-12-18">18</time>
+          <time datetime="2026-12-19">19</time>
+          <time datetime="2026-12-20">20</time>
+          <time datetime="2026-12-21">21</time>
+          <time datetime="2026-12-22">22</time>
+          <time datetime="2026-12-23">23</time>
+          <time datetime="2026-12-24">24</time>
+          <time datetime="2026-12-25">25</time>
+          <time datetime="2026-12-26">26</time>
+          <time class="wedding-day" datetime="2026-12-27">
+            <svg class="wedding-heart" viewBox="0 0 48 48" aria-hidden="true">
+              <path d="M24 42.2 6.1 24.8C-2.6 16.4 3.2 2 14.4 2c4.2 0 7.8 2.2 9.6 5.7C25.8 4.2 29.4 2 33.6 2c11.2 0 17 14.4 8.3 22.8L24 42.2Z"/>
+            </svg>
+            <span>27</span>
+          </time>
+          <time datetime="2026-12-28">28</time>
+          <time datetime="2026-12-29">29</time>
+          <time datetime="2026-12-30">30</time>
+          <time datetime="2026-12-31">31</time>
+        </div>
+        <div class="countdown" aria-label="Đếm ngược đến ngày cưới">
+          <div class="countdown-item">
+            <span class="countdown-value" data-countdown="days">00</span>
+            <span class="countdown-label">NGÀY</span>
+          </div>
+          <div class="countdown-item">
+            <span class="countdown-value" data-countdown="hours">00</span>
+            <span class="countdown-label">GIỜ</span>
+          </div>
+          <div class="countdown-item">
+            <span class="countdown-value" data-countdown="minutes">00</span>
+            <span class="countdown-label">PHÚT</span>
+          </div>
+          <div class="countdown-item">
+            <span class="countdown-value" data-countdown="seconds">00</span>
+            <span class="countdown-label">GIÂY</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="ceremony-section" aria-labelledby="ceremonyTitle">
+      <header class="ceremony-heading">
+        <p class="ceremony-kicker">CEREMONY</p>
+        <h2 class="ceremony-title" id="ceremonyTitle">Ngày vui của chúng mình</h2>
+      </header>
+      <div class="ceremony-card">
+        <article class="ceremony-event">
+          <div class="ceremony-date" aria-label="Ngày 27 tháng 12">
+            <span class="ceremony-date-day">27</span>
+            <span class="ceremony-date-month">THÁNG 12</span>
+          </div>
+          <div>
+            <p class="ceremony-side">NHÀ TRAI</p>
+            <h3 class="ceremony-name">Lễ thành hôn</h3>
+            <time class="ceremony-time" datetime="2026-12-27T11:45">11:45 · Chủ Nhật, 27/12/2026</time>
+            <p class="ceremony-lunar">Tức ngày 19 tháng 11 năm Bính Ngọ</p>
+            <p class="ceremony-address">Tư gia nhà trai · Mộ Trạch, Đường An, Hải Phòng</p>
+            <a class="ceremony-directions" href="https://maps.google.com/" target="_blank" rel="noopener noreferrer" aria-label="Chỉ đường nhà trai trên Google Maps">Chỉ đường</a>
+          </div>
+        </article>
+        <article class="ceremony-event">
+          <div class="ceremony-date" aria-label="Ngày 27 tháng 12">
+            <span class="ceremony-date-day">27</span>
+            <span class="ceremony-date-month">THÁNG 12</span>
+          </div>
+          <div>
+            <p class="ceremony-side">NHÀ GÁI</p>
+            <h3 class="ceremony-name">Lễ Vu Quy</h3>
+            <time class="ceremony-time" datetime="2026-12-27T09:00">09:00 · Chủ Nhật, 27/12/2026</time>
+            <p class="ceremony-lunar">Tức ngày 19 tháng 11 năm Bính Ngọ</p>
+            <p class="ceremony-address">Tư gia nhà gái · Đồng Lang, Ngọc Thiện, Bắc Ninh</p>
+            <a class="ceremony-directions" href="https://maps.google.com/" target="_blank" rel="noopener noreferrer" aria-label="Chỉ đường nhà gái trên Google Maps">Chỉ đường</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="party-section" aria-labelledby="partyTitle">
+      <header class="party-heading">
+        <p class="party-kicker">WEDDING PARTY</p>
+        <h2 class="party-title" id="partyTitle">Mời bạn dự tiệc cưới</h2>
+        <p class="party-intro">Thân mời bạn tới dùng bữa tiệc thân mật, chung vui cùng gia đình chúng tôi trong ngày trọng đại.</p>
+      </header>
+      <div class="party-list">
+        <article class="party-card">
+          <img class="party-photo" src="Background_1.jpg" alt="Cô dâu chú rể trong tiệc cưới nhà trai">
+          <div>
+            <p class="party-side">NHÀ TRAI</p>
+            <h3 class="party-name">Tiệc cưới nhà trai</h3>
+            <time class="party-time" datetime="2026-12-26T17:00">17:00 · Thứ Bảy, 26/12/2026</time>
+            <p class="party-lunar">Tức ngày 18 tháng 11 năm Bính Ngọ</p>
+            <p class="party-address">Tư gia nhà trai · Mộ Trạch, Đường An, Hải Phòng</p>
+          </div>
+          <div class="party-actions">
+            <a class="party-action" href="https://maps.google.com/" target="_blank" rel="noopener noreferrer">Chỉ đường</a>
+          </div>
+        </article>
+        <article class="party-card">
+          <img class="party-photo" src="NAM00208.jpg" alt="Cô dâu chú rể trong tiệc cưới nhà gái">
+          <div>
+            <p class="party-side">NHÀ GÁI</p>
+            <h3 class="party-name">Tiệc cưới nhà gái</h3>
+            <time class="party-time" datetime="2026-12-26T16:00">16:00 · Thứ Bảy, 26/12/2026</time>
+            <p class="party-lunar">Tức ngày 18 tháng 11 năm Bính Ngọ</p>
+            <p class="party-address">Tư gia nhà gái · Đồng Lang, Ngọc Thiện, Bắc Ninh</p>
+          </div>
+          <div class="party-actions">
+            <a class="party-action" href="https://maps.google.com/" target="_blank" rel="noopener noreferrer">Chỉ đường</a>
+            <a class="party-action" href="tel:" aria-label="Gọi điện nhà gái">Gọi điện</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="gallery-section" aria-labelledby="galleryTitle">
+      <header class="gallery-heading">
+        <p class="gallery-kicker">GALLERY</p>
+        <h2 class="gallery-title" id="galleryTitle">Khoảnh khắc</h2>
+      </header>
+      <div class="gallery-grid">
+        <div class="gallery-column">
+          <img class="gallery-photo" src="NAM00630.jpg" alt="Cô dâu chú rể đứng giữa hoa">
+          <img class="gallery-photo" src="Background_1.jpg" alt="Cô dâu chú rể trao nhau khoảnh khắc ngọt ngào">
+          <img class="gallery-photo" src="NAM00488.jpg" alt="Cô dâu chú rể ngồi bên nhau">
+          <img class="gallery-photo" src="NAM00343.jpg" alt="Cô dâu chú rể trong lễ phục cưới">
+        </div>
+        <div class="gallery-column">
+          <img class="gallery-photo gallery-photo--landscape" src="NAM01105.jpg" alt="Cô dâu chú rể ngồi trong khu vườn">
+          <img class="gallery-photo" src="NAM00255.jpg" alt="Cô dâu chú rể đứng bên nhau">
+          <img class="gallery-photo" src="NAM00285.jpg" alt="Cô dâu chú rể nhìn nhau">
+          <img class="gallery-photo" src="NAM01745.jpg" alt="Cô dâu chú rể trong trang phục truyền thống">
+        </div>
+      </div>
+    </section>
+
+    <section class="gift-section" aria-labelledby="giftTitle">
+      <header class="gift-heading">
+        <p class="gift-kicker">WEDDING GIFT</p>
+        <h2 class="gift-title" id="giftTitle">Gửi quà mừng</h2>
+      </header>
+      <div class="gift-grid">
+        <article class="gift-card">
+          <p class="gift-recipient-label">MỪNG CHÚ RỂ</p>
+          <h3 class="gift-recipient">Vũ Nhật Nam</h3>
+          <button class="gift-toggle" type="button" aria-expanded="false" aria-controls="groomGiftDetails">Xem mã QR</button>
+          <div class="gift-details" id="groomGiftDetails" hidden>
+            <img class="gift-qr" src="https://img.vietqr.io/image/VIB-369846374-compact2.png?accountName=VU%20NHAT%20NAM" alt="Mã QR nhận quà cho Vũ Nhật Nam">
+            <p class="gift-bank">VIB</p>
+            <p class="gift-account-number">3698 4637 4</p>
+            <p class="gift-account-name">VU NHAT NAM</p>
+            <button class="gift-copy" type="button" data-account-number="369846374">Sao chép số TK</button>
+            <span class="gift-copy-status" aria-live="polite"></span>
+          </div>
+        </article>
+        <article class="gift-card">
+          <p class="gift-recipient-label">MỪNG CÔ DÂU</p>
+          <h3 class="gift-recipient">Nguyễn Thị Hoan</h3>
+          <button class="gift-toggle" type="button" aria-expanded="false" aria-controls="brideGiftDetails">Xem mã QR</button>
+          <div class="gift-details" id="brideGiftDetails" hidden>
+            <img class="gift-qr" src="https://img.vietqr.io/image/ICB-101872273088-compact2.png?accountName=NGUYEN%20THI%20HOAN" alt="Mã QR nhận quà cho Nguyễn Thị Hoan">
+            <p class="gift-bank">VietinBank</p>
+            <p class="gift-account-number">1018 7227 3088</p>
+            <p class="gift-account-name">NGUYEN THI HOAN</p>
+            <button class="gift-copy" type="button" data-account-number="101872273088">Sao chép số TK</button>
+            <span class="gift-copy-status" aria-live="polite"></span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="thank-you-section" aria-labelledby="thankYouTitle">
+      <div class="thank-you-content">
+        <h2 class="thank-you-title" id="thankYouTitle">Thank you</h2>
+        <p class="thank-you-names">VŨ NHẬT NAM &amp; NGUYỄN THỊ HOAN</p>
+        <div class="thank-you-actions">
+          <a class="thank-you-action" data-facebook-share href="https://www.facebook.com/sharer/sharer.php" target="_blank" rel="noopener noreferrer">Chia sẻ Facebook</a>
+          <button class="thank-you-action" data-copy-page type="button">Sao chép link</button>
+        </div>
+        <p class="thank-you-status" data-share-status aria-live="polite"></p>
+      </div>
+    </section>
+
+  </main>
+  
+  
+  <audio id="bgMusic" loop preload="auto">
+  <source src="./music.mp3" type="audio/mpeg">
+</audio>
+
+<button id="musicToggle" aria-label="Toggle background music">
+  ♫
+</button>
+
+<script>
+  const weddingDate = new Date(2026, 11, 27, 12, 0, 0);
+  const countdownValues = {
+    days: document.querySelector('[data-countdown="days"]'),
+    hours: document.querySelector('[data-countdown="hours"]'),
+    minutes: document.querySelector('[data-countdown="minutes"]'),
+    seconds: document.querySelector('[data-countdown="seconds"]')
+  };
+
+  function updateCountdown() {
+    let remaining = Math.max(0, weddingDate.getTime() - Date.now());
+    const days = Math.floor(remaining / 86400000);
+    remaining %= 86400000;
+    const hours = Math.floor(remaining / 3600000);
+    remaining %= 3600000;
+    const minutes = Math.floor(remaining / 60000);
+    const seconds = Math.floor((remaining % 60000) / 1000);
+
+    countdownValues.days.textContent = String(days).padStart(2, "0");
+    countdownValues.hours.textContent = String(hours).padStart(2, "0");
+    countdownValues.minutes.textContent = String(minutes).padStart(2, "0");
+    countdownValues.seconds.textContent = String(seconds).padStart(2, "0");
+  }
+
+  updateCountdown();
+  window.setInterval(updateCountdown, 1000);
+
+  document.querySelectorAll(".gift-toggle").forEach((button) => {
+    button.addEventListener("click", () => {
+      const details = document.getElementById(button.getAttribute("aria-controls"));
+      const expanded = button.getAttribute("aria-expanded") === "true";
+      details.hidden = expanded;
+      button.setAttribute("aria-expanded", String(!expanded));
+      button.textContent = expanded ? "Xem mã QR" : "Ẩn mã QR";
+    });
+  });
+
+  document.querySelectorAll(".gift-copy").forEach((button) => {
+    button.addEventListener("click", async () => {
+      const status = button.closest(".gift-card").querySelector(".gift-copy-status");
+      if (!navigator.clipboard?.writeText) {
+        status.textContent = "Trình duyệt không hỗ trợ sao chép. Vui lòng nhập thủ công.";
+        return;
+      }
+
+      try {
+        await navigator.clipboard.writeText(button.dataset.accountNumber);
+        button.textContent = "Đã sao chép";
+        status.textContent = "Đã sao chép số tài khoản.";
+      } catch (error) {
+        status.textContent = "Không thể sao chép. Vui lòng thử lại.";
+        console.error("Unable to copy the bank account number.", error);
+      }
+    });
+  });
+
+  document.querySelector("[data-facebook-share]").href =
+    `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(window.location.href)}`;
+
+  document.querySelector("[data-copy-page]").addEventListener("click", async (event) => {
+    const button = event.currentTarget;
+    const status = document.querySelector("[data-share-status]");
+    if (!navigator.clipboard?.writeText) {
+      status.textContent = "Trình duyệt không hỗ trợ sao chép link.";
+      return;
+    }
+
+    try {
+      await navigator.clipboard.writeText(window.location.href);
+      button.textContent = "Đã sao chép link";
+      status.textContent = "Đã sao chép link thiệp cưới.";
+    } catch (error) {
+      status.textContent = "Không thể sao chép link. Vui lòng thử lại.";
+      console.error("Unable to copy the invitation link.", error);
+    }
+  });
+
+  const music = document.getElementById("bgMusic");
+  const toggle = document.getElementById("musicToggle");
+
+  let isPlaying = false;
+
+  async function playMusic() {
+    try {
+      await music.play();
+      isPlaying = true;
+      toggle.textContent = "♫";
+      toggle.classList.add("playing");
+    } catch (error) {
+      isPlaying = false;
+      toggle.textContent = "♪";
+      toggle.classList.remove("playing");
+    }
+  }
+
+  toggle.addEventListener("click", () => {
+    if (isPlaying) {
+      music.pause();
+      isPlaying = false;
+      toggle.textContent = "♪";
+      toggle.classList.remove("playing");
+    } else {
+      playMusic();
+    }
+  });
+
+  // Attempt autoplay when entering the website
+  playMusic();
+</script>
+
+
+</body>
+</html>
