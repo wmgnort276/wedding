@@ -133,6 +133,13 @@
       letter-spacing: .34em;
       white-space: nowrap;
     }
+    .guest-name {
+      margin: -12px 0 24px;
+      color: #718067;
+      font-family: "Great Vibes", cursive;
+      font-size: clamp(34px, 9vw, 44px);
+      line-height: 1.1;
+    }
     .story-copy {
       max-width: 405px;
       margin: 0 auto;
@@ -160,8 +167,8 @@
     .parent-name {
       margin: 0;
       color: #2f3b43;
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: 16px;
+      font-family: 'Quicksand';
+      font-size: 14px;
       line-height: 1.55;
     }
     .couple {
@@ -497,7 +504,7 @@
       margin: 0 0 10px;
       color: var(--ink);
       font-family: Georgia, "Times New Roman", serif;
-      font-size: 25px;
+      font-size: 22px;
       font-style: italic;
       font-weight: 400;
       line-height: 1.2;
@@ -802,10 +809,11 @@
         <path d="M12 21h54" stroke="currentColor" stroke-width=".8"/>
       </svg>
 
-      <p class="story-kicker">TRÂN TRỌNG KÍNH MỜI</p>
-      <p class="story-copy">
+      <p class="story-kicker" id="guestGreeting">TRÂN TRỌNG KÍNH MỜI</p>
+      <p class="guest-name" id="guestName" hidden></p>
+      <p class="story-copy" id="invitationMessage">
         Tới dự lễ thành hôn chung vui cùng gia đình chúng tôi.
-        Sự hiện diện của bạn là món quà ý nghĩa nhất trong ngày hạnh phúc của chúng tôi.
+        Sự hiện diện của bạn là món quà ý nghĩa nhất trong ngày vui này.
       </p>
 
       <div class="parents">
@@ -920,7 +928,7 @@
           <div>
             <p class="ceremony-side">NHÀ TRAI</p>
             <h3 class="ceremony-name">Lễ thành hôn</h3>
-            <time class="ceremony-time" datetime="2026-12-27T11:45">11:45 · Chủ Nhật, 27/12/2026</time>
+            <time class="ceremony-time" datetime="2026-12-27T11:45">11:00 · Chủ Nhật, 27/12/2026</time>
             <p class="ceremony-lunar">Tức ngày 19 tháng 11 năm Bính Ngọ</p>
             <p class="ceremony-address">Tư gia nhà trai · Mộ Trạch, Đường An, Hải Phòng</p>
             <a class="ceremony-directions" href="https://maps.app.goo.gl/qVyxJ5jp1fH1YuFA6" target="_blank" rel="noopener noreferrer" aria-label="Chỉ đường nhà trai trên Google Maps">Chỉ đường</a>
@@ -934,7 +942,7 @@
           <div>
             <p class="ceremony-side">NHÀ GÁI</p>
             <h3 class="ceremony-name">Lễ Vu Quy</h3>
-            <time class="ceremony-time" datetime="2026-12-27T09:00">09:00 · Chủ Nhật, 27/12/2026</time>
+            <time class="ceremony-time" datetime="2026-12-27T09:00">08:00 · Chủ Nhật, 27/12/2026</time>
             <p class="ceremony-lunar">Tức ngày 19 tháng 11 năm Bính Ngọ</p>
             <p class="ceremony-address">Tư gia nhà gái · Đồng Lạng, Ngọc Thiện, Bắc Ninh</p>
             <a class="ceremony-directions" href="https://maps.app.goo.gl/zVxupiaqHkhrC7xz7" target="_blank" rel="noopener noreferrer" aria-label="Chỉ đường nhà gái trên Google Maps">Chỉ đường</a>
@@ -947,7 +955,7 @@
       <header class="party-heading">
         <p class="party-kicker">WEDDING PARTY</p>
         <!-- <h2 class="party-title" id="partyTitle">Mời bạn dự tiệc cưới</h2> -->
-        <p class="party-intro">Thân mời bạn tới dùng bữa tiệc thân mật, chung vui cùng gia đình chúng tôi trong ngày trọng đại.</p>
+        <p class="party-intro" id="partyInvitation">Thân mời bạn tới dùng bữa tiệc thân mật, chung vui cùng gia đình chúng tôi trong ngày trọng đại.</p>
       </header>
       <div class="party-list">
         <article class="party-card">
@@ -1057,6 +1065,36 @@
 </button>
 
 <script>
+  const invitationParams = new URLSearchParams(window.location.search);
+  const guestName = invitationParams.get("guest")?.trim().replace(/\s+/g, " ");
+  const guestSalutation = invitationParams.get("salutation")?.trim().replace(/\s+/g, " ") || "bạn";
+
+  if (guestName) {
+    const recipient = `${guestSalutation} ${guestName}`;
+    const displaySalutation = guestSalutation.replace(/^./u, (letter) => letter.toLocaleUpperCase("vi-VN"));
+    const salutationKey = guestSalutation.toLocaleLowerCase("vi-VN");
+    const selfReferenceBySalutation = new Map([
+      ["anh", "chúng em"],
+      ["chị", "chúng em"],
+      ["anh chị", "chúng em"],
+      ["bạn", "chúng mình"],
+      ["em", "anh chị"],
+      ["bác", "chúng cháu"],
+      ["cô", "chúng cháu"],
+      ["chú", "chúng cháu"],
+      ["cô chú", "chúng cháu"]
+    ]);
+    const selfReference = selfReferenceBySalutation.get(salutationKey) || "chúng tôi";
+    const familyReference = selfReference === "anh chị" ? "gia đình anh chị" : `gia đình ${selfReference}`;
+    const guestNameElement = document.getElementById("guestName");
+    guestNameElement.textContent = `${displaySalutation} ${guestName}`;
+    guestNameElement.hidden = false;
+    document.getElementById("invitationMessage").textContent =
+      `Thân mời ${recipient} tới dự lễ thành hôn chung vui cùng ${familyReference}. Sự hiện diện của ${guestSalutation} là món quà ý nghĩa nhất trong ngày vui này.`;
+    document.getElementById("partyInvitation").textContent =
+      `Thân mời ${recipient} tới dùng bữa tiệc thân mật, chung vui cùng ${familyReference} trong ngày trọng đại.`;
+  }
+
   const weddingDate = new Date(2026, 11, 27, 12, 0, 0);
   const countdownValues = {
     days: document.querySelector('[data-countdown="days"]'),
