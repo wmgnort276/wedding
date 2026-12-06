@@ -754,12 +754,6 @@
       text-decoration: none;
       cursor: pointer;
     }
-    .thank-you-status {
-      min-height: 1em;
-      margin: 8px 0 0;
-      color: #fff;
-      font-size: 12px;
-    }
     @media (max-width: 380px) {
       .gift-section { padding-right: 20px; padding-left: 20px; }
       .gift-grid { gap: 10px; }
@@ -915,7 +909,7 @@
     <section class="ceremony-section" aria-labelledby="ceremonyTitle">
       <header class="ceremony-heading">
         <p class="ceremony-kicker">CEREMONY</p>
-        <h2 class="ceremony-title" id="ceremonyTitle">Ngày vui của chúng mình</h2>
+        <!-- <h2 class="ceremony-title" id="ceremonyTitle">Ngày vui của chúng mình</h2> -->
       </header>
       <div class="ceremony-card">
         <article class="ceremony-event">
@@ -946,13 +940,13 @@
             <a class="ceremony-directions" href="https://maps.app.goo.gl/zVxupiaqHkhrC7xz7" target="_blank" rel="noopener noreferrer" aria-label="Chỉ đường nhà gái trên Google Maps">Chỉ đường</a>
           </div>
         </article>
-      </div>ạng
+      </div>
     </section>
 
     <section class="party-section" aria-labelledby="partyTitle">
       <header class="party-heading">
         <p class="party-kicker">WEDDING PARTY</p>
-        <h2 class="party-title" id="partyTitle">Mời bạn dự tiệc cưới</h2>
+        <!-- <h2 class="party-title" id="partyTitle">Mời bạn dự tiệc cưới</h2> -->
         <p class="party-intro">Thân mời bạn tới dùng bữa tiệc thân mật, chung vui cùng gia đình chúng tôi trong ngày trọng đại.</p>
       </header>
       <div class="party-list">
@@ -989,7 +983,7 @@
     <section class="gallery-section" aria-labelledby="galleryTitle">
       <header class="gallery-heading">
         <p class="gallery-kicker">GALLERY</p>
-        <h2 class="gallery-title" id="galleryTitle">Khoảnh khắc</h2>
+        <!-- <h2 class="gallery-title" id="galleryTitle">Khoảnh khắc</h2> -->
       </header>
       <div class="gallery-grid">
         <div class="gallery-column">
@@ -1046,7 +1040,6 @@
       <div class="thank-you-content">
         <h2 class="thank-you-title" id="thankYouTitle">Thank you</h2>
         <p class="thank-you-names">VŨ NHẬT NAM &amp; NGUYỄN THỊ HOAN</p>
-        <p class="thank-you-status" data-share-status aria-live="polite"></p>
       </div>
     </section>
 
@@ -1161,27 +1154,6 @@
         console.error("Unable to copy the bank account number.", error);
       }
     });
-  });
-
-  document.querySelector("[data-facebook-share]").href =
-    `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(window.location.href)}`;
-
-  document.querySelector("[data-copy-page]").addEventListener("click", async (event) => {
-    const button = event.currentTarget;
-    const status = document.querySelector("[data-share-status]");
-    if (!navigator.clipboard?.writeText) {
-      status.textContent = "Trình duyệt không hỗ trợ sao chép link.";
-      return;
-    }
-
-    try {
-      await navigator.clipboard.writeText(window.location.href);
-      button.textContent = "Đã sao chép link";
-      status.textContent = "Đã sao chép link thiệp cưới.";
-    } catch (error) {
-      status.textContent = "Không thể sao chép link. Vui lòng thử lại.";
-      console.error("Unable to copy the invitation link.", error);
-    }
   });
 
   const music = document.getElementById("bgMusic");
