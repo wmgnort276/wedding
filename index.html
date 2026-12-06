@@ -607,6 +607,7 @@
     }
     .gift-grid {
       display: grid;
+      align-items: start;
       grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 14px;
       width: 100%;
@@ -630,7 +631,7 @@
       margin: 0 0 18px;
       color: var(--ink);
       font-family: Georgia, "Times New Roman", serif;
-      font-size: 21px;
+      font-size: 16px;
       font-style: italic;
       font-weight: 400;
       line-height: 1.25;
@@ -656,6 +657,7 @@
       justify-items: center;
       gap: 8px;
       margin-top: 16px;
+      overflow: hidden;
     }
     .gift-details[hidden] {
       display: none;
@@ -762,7 +764,7 @@
       .gift-section { padding-right: 20px; padding-left: 20px; }
       .gift-grid { gap: 10px; }
       .gift-card { padding-right: 10px; padding-left: 10px; }
-      .gift-recipient { font-size: 18px; }
+      .gift-recipient { font-size: 14px; }
       .gift-toggle,
       .gift-copy { font-size: 12px; }
     }
@@ -783,7 +785,7 @@
     }
     @media (max-width: 480px) {
       #musicToggle { right: 16px; }
-x    }
+    }
   </style>
 </head>
 <body>
@@ -819,14 +821,14 @@ x    }
         </div>
         <div class="parent-side">
           <p class="parent-label">NHÀ GÁI</p>
-          <p class="parent-name">Ông Nguyễn Văn Thế<br>Bà Nguyễn Thị Hoa</p>
-        </div>
+          <p class="parent-name">Ông Nguyễn Thể<br>Vũ Thị Hoa</p>
+        </div>l
       </div>
 
       <div class="couple">
         <div class="person">
           <div class="portrait">
-            <img class="groom-image" src="NAM00255.webp" alt="Vũ Nhật Nam" loading="lazy" decoding="async">
+            <img class="groom-image" src="NAM00630.webp" alt="Vũ Nhật Nam" loading="lazy" decoding="async">
           </div>
           <p class="person-label">CHÚ RỂ</p>
           <p class="person-name">Vũ Nhật Nam</p>
@@ -927,7 +929,7 @@ x    }
             <time class="ceremony-time" datetime="2026-12-27T11:45">11:45 · Chủ Nhật, 27/12/2026</time>
             <p class="ceremony-lunar">Tức ngày 19 tháng 11 năm Bính Ngọ</p>
             <p class="ceremony-address">Tư gia nhà trai · Mộ Trạch, Đường An, Hải Phòng</p>
-            <a class="ceremony-directions" href="https://maps.google.com/" target="_blank" rel="noopener noreferrer" aria-label="Chỉ đường nhà trai trên Google Maps">Chỉ đường</a>
+            <a class="ceremony-directions" href="https://maps.app.goo.gl/qVyxJ5jp1fH1YuFA6" target="_blank" rel="noopener noreferrer" aria-label="Chỉ đường nhà trai trên Google Maps">Chỉ đường</a>
           </div>
         </article>
         <article class="ceremony-event">
@@ -941,7 +943,7 @@ x    }
             <time class="ceremony-time" datetime="2026-12-27T09:00">09:00 · Chủ Nhật, 27/12/2026</time>
             <p class="ceremony-lunar">Tức ngày 19 tháng 11 năm Bính Ngọ</p>
             <p class="ceremony-address">Tư gia nhà gái · Đồng Lang, Ngọc Thiện, Bắc Ninh</p>
-            <a class="ceremony-directions" href="https://maps.google.com/" target="_blank" rel="noopener noreferrer" aria-label="Chỉ đường nhà gái trên Google Maps">Chỉ đường</a>
+            <a class="ceremony-directions" href="https://maps.app.goo.gl/zVxupiaqHkhrC7xz7" target="_blank" rel="noopener noreferrer" aria-label="Chỉ đường nhà gái trên Google Maps">Chỉ đường</a>
           </div>
         </article>
       </div>
@@ -964,7 +966,7 @@ x    }
             <p class="party-address">Tư gia nhà trai · Mộ Trạch, Đường An, Hải Phòng</p>
           </div>
           <div class="party-actions">
-            <a class="party-action" href="https://maps.google.com/" target="_blank" rel="noopener noreferrer">Chỉ đường</a>
+            <a class="party-action" href="https://maps.app.goo.gl/qVyxJ5jp1fH1YuFA6" target="_blank" rel="noopener noreferrer">Chỉ đường</a>
           </div>
         </article>
         <article class="party-card">
@@ -977,8 +979,8 @@ x    }
             <p class="party-address">Tư gia nhà gái · Đồng Lang, Ngọc Thiện, Bắc Ninh</p>
           </div>
           <div class="party-actions">
-            <a class="party-action" href="https://maps.google.com/" target="_blank" rel="noopener noreferrer">Chỉ đường</a>
-            <a class="party-action" href="tel:" aria-label="Gọi điện nhà gái">Gọi điện</a>
+            <a class="party-action" href="https://maps.app.goo.gl/zVxupiaqHkhrC7xz7" target="_blank" rel="noopener noreferrer">Chỉ đường</a>
+            <a class="party-action" href="tel:0869814082" aria-label="Gọi điện nhà gái">Gọi điện</a>
           </div>
         </article>
       </div>
@@ -991,15 +993,15 @@ x    }
       </header>
       <div class="gallery-grid">
         <div class="gallery-column">
-          <img class="gallery-photo" src="NAM00630.webp" alt="Cô dâu chú rể đứng giữa hoa" loading="lazy" decoding="async">
-          <img class="gallery-photo" src="Background_1.webp" alt="Cô dâu chú rể trao nhau khoảnh khắc ngọt ngào" loading="lazy" decoding="async">
+          <img class="gallery-photo" src="NAM00611.webp" alt="Cô dâu cwebphú rể đứng giữa hoa" loading="lazy" decoding="async">
+          <img class="gallery-photo" src="NAM00658.webp" alt="Cô dâu chú rể trao nhau khoảnh khắc ngọt ngào" loading="lazy" decoding="async">
           <img class="gallery-photo" src="NAM00488.webp" alt="Cô dâu chú rể ngồi bên nhau" loading="lazy" decoding="async">
           <img class="gallery-photo" src="NAM00343.webp" alt="Cô dâu chú rể trong lễ phục cưới" loading="lazy" decoding="async">
         </div>
         <div class="gallery-column">
           <img class="gallery-photo gallery-photo--landscape" src="NAM01105.webp" alt="Cô dâu chú rể ngồi trong khu vườn" loading="lazy" decoding="async">
-          <img class="gallery-photo" src="NAM00255.webp" alt="Cô dâu chú rể đứng bên nhau" loading="lazy" decoding="async">
-          <img class="gallery-photo" src="NAM00285.webp" alt="Cô dâu chú rể nhìn nhau" loading="lazy" decoding="async">
+          <img class="gallery-photo" src="NAM01059.webp" alt="Cô dâu chú rể đứng bên nhau" loading="lazy" decoding="async">
+          <img class="gallery-photo" src="NAM00404.webp" alt="Cô dâu chú rể nhìn nhau" loading="lazy" decoding="async">
           <img class="gallery-photo" src="NAM01745.webp" alt="Cô dâu chú rể trong trang phục truyền thống" loading="lazy" decoding="async">
         </div>
       </div>
@@ -1013,7 +1015,7 @@ x    }
       <div class="gift-grid">
         <article class="gift-card">
           <p class="gift-recipient-label">MỪNG CHÚ RỂ</p>
-          <h3 class="gift-recipient">Vũ Nhật Nam</h3>
+          <p class="gift-recipient">Vũ Nhật Nam</p>
           <button class="gift-toggle" type="button" aria-expanded="false" aria-controls="groomGiftDetails">Xem mã QR</button>
           <div class="gift-details" id="groomGiftDetails" hidden>
             <img class="gift-qr" src="https://img.vietqr.io/image/VIB-369846374-compact2.png?accountName=VU%20NHAT%20NAM" alt="Mã QR nhận quà cho Vũ Nhật Nam" loading="lazy" decoding="async">
@@ -1026,7 +1028,7 @@ x    }
         </article>
         <article class="gift-card">
           <p class="gift-recipient-label">MỪNG CÔ DÂU</p>
-          <h3 class="gift-recipient">Nguyễn Thị Hoan</h3>
+          <p class="gift-recipient">Nguyễn Thị Hoan</p>
           <button class="gift-toggle" type="button" aria-expanded="false" aria-controls="brideGiftDetails">Xem mã QR</button>
           <div class="gift-details" id="brideGiftDetails" hidden>
             <img class="gift-qr" src="https://img.vietqr.io/image/ICB-101872273088-compact2.png?accountName=NGUYEN%20THI%20HOAN" alt="Mã QR nhận quà cho Nguyễn Thị Hoan" loading="lazy" decoding="async">
@@ -1044,10 +1046,6 @@ x    }
       <div class="thank-you-content">
         <h2 class="thank-you-title" id="thankYouTitle">Thank you</h2>
         <p class="thank-you-names">VŨ NHẬT NAM &amp; NGUYỄN THỊ HOAN</p>
-        <div class="thank-you-actions">
-          <a class="thank-you-action" data-facebook-share href="https://www.facebook.com/sharer/sharer.php" target="_blank" rel="noopener noreferrer">Chia sẻ Facebook</a>
-          <button class="thank-you-action" data-copy-page type="button">Sao chép link</button>
-        </div>
         <p class="thank-you-status" data-share-status aria-live="polite"></p>
       </div>
     </section>
@@ -1091,12 +1089,58 @@ x    }
   window.setInterval(updateCountdown, 1000);
 
   document.querySelectorAll(".gift-toggle").forEach((button) => {
+    let hideTimer;
+
     button.addEventListener("click", () => {
       const details = document.getElementById(button.getAttribute("aria-controls"));
       const expanded = button.getAttribute("aria-expanded") === "true";
-      details.hidden = expanded;
+      const shouldExpand = !expanded;
+      const startHeight = details.hidden ? 0 : details.getBoundingClientRect().height;
+      const startMargin = details.hidden ? "0px" : getComputedStyle(details).marginTop;
+
+      window.clearTimeout(hideTimer);
+      details.getAnimations?.().forEach((animation) => animation.cancel());
       button.setAttribute("aria-expanded", String(!expanded));
-      button.textContent = expanded ? "Xem mã QR" : "Ẩn mã QR";
+      button.textContent = shouldExpand ? "Ẩn mã QR" : "Xem mã QR";
+      details.inert = !shouldExpand;
+
+      if (shouldExpand) {
+        details.hidden = false;
+      }
+
+      const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      if (reduceMotion || typeof details.animate !== "function") {
+        details.hidden = !shouldExpand;
+        return;
+      }
+
+      const duration = 360;
+      const easing = "cubic-bezier(.22, 1, .36, 1)";
+
+      if (shouldExpand) {
+        const endHeight = details.scrollHeight;
+        details.animate(
+          [
+            { height: `${startHeight}px`, marginTop: startMargin, opacity: 0, transform: "translateY(-8px)" },
+            { height: `${endHeight}px`, marginTop: "16px", opacity: 1, transform: "translateY(0)" }
+          ],
+          { duration, easing }
+        );
+      } else {
+        details.animate(
+          [
+            { height: `${startHeight}px`, marginTop: startMargin, opacity: 1, transform: "translateY(0)" },
+            { height: "0px", marginTop: "0px", opacity: 0, transform: "translateY(-8px)" }
+          ],
+          { duration, easing, fill: "forwards" }
+        );
+
+        hideTimer = window.setTimeout(() => {
+          if (button.getAttribute("aria-expanded") === "false") {
+            details.hidden = true;
+          }
+        }, duration);
+      }
     });
   });
 
