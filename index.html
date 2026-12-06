@@ -951,7 +951,7 @@
       </header>
       <div class="party-list">
         <article class="party-card">
-          <img class="party-photo" src="Background_1.webp" alt="Cô dâu chú rể trong tiệc cưới nhà trai" loading="lazy" decoding="async">
+          <img class="party-photo" src="NAM00332.webp" alt="Cô dâu chú rể trong tiệc cưới nhà trai" loading="lazy" decoding="async">
           <div>
             <p class="party-side">NHÀ TRAI</p>
             <h3 class="party-name">Tiệc cưới nhà trai</h3>
@@ -987,7 +987,8 @@
       </header>
       <div class="gallery-grid">
         <div class="gallery-column">
-          <img class="gallery-photo" src="NAM00611.webp" alt="Cô dâu cwebphú rể đứng giữa hoa" loading="lazy" decoding="async">
+          <img class="gallery-photo" src="NAM00611.webp" alt="Cô dâu c
+          hú rể đứng giữa hoa" loading="lazy" decoding="async">
           <img class="gallery-photo" src="NAM00658.webp" alt="Cô dâu chú rể trao nhau khoảnh khắc ngọt ngào" loading="lazy" decoding="async">
           <img class="gallery-photo" src="NAM00488.webp" alt="Cô dâu chú rể ngồi bên nhau" loading="lazy" decoding="async">
           <img class="gallery-photo" src="NAM00343.webp" alt="Cô dâu chú rể trong lễ phục cưới" loading="lazy" decoding="async">
@@ -1004,7 +1005,8 @@
     <section class="gift-section" aria-labelledby="giftTitle">
       <header class="gift-heading">
         <p class="gift-kicker">WEDDING GIFT</p>
-        <h2 class="gift-title" id="giftTitle">Gửi quà mừng</h2>
+        <!-- <h2 class="gift-title" id="giftTitle">Gửi quà mừng</h2>
+          -->
       </header>
       <div class="gift-grid">
         <article class="gift-card">
@@ -1137,16 +1139,45 @@
     });
   });
 
+  async function copyTextToClipboard(text) {
+    let clipboardError;
+
+    if (navigator.clipboard?.writeText) {
+      try {
+        await navigator.clipboard.writeText(text);
+        return;
+      } catch (error) {
+        clipboardError = error;
+      }
+    }
+
+    const textarea = document.createElement("textarea");
+    textarea.value = text;
+    textarea.setAttribute("readonly", "");
+    textarea.style.position = "fixed";
+    textarea.style.left = "-9999px";
+    document.body.append(textarea);
+
+    let copied = false;
+    try {
+      textarea.select();
+      textarea.setSelectionRange(0, text.length);
+      copied = typeof document.execCommand === "function" && document.execCommand("copy");
+    } finally {
+      textarea.remove();
+    }
+
+    if (!copied) {
+      throw clipboardError || new Error("The browser rejected the clipboard copy request.");
+    }
+  }
+
   document.querySelectorAll(".gift-copy").forEach((button) => {
     button.addEventListener("click", async () => {
       const status = button.closest(".gift-card").querySelector(".gift-copy-status");
-      if (!navigator.clipboard?.writeText) {
-        status.textContent = "Trình duyệt không hỗ trợ sao chép. Vui lòng nhập thủ công.";
-        return;
-      }
 
       try {
-        await navigator.clipboard.writeText(button.dataset.accountNumber);
+        await copyTextToClipboard(button.dataset.accountNumber);
         button.textContent = "Đã sao chép";
         status.textContent = "Đã sao chép số tài khoản.";
       } catch (error) {
